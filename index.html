@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Ayasib Coffee offers fresh coffee, pastries, and a cozy space to relax and work."
+    />
+    <title>Garete,Arciaga Cofee Shop</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container nav-container">
+        <a href="index.html" class="logo">Ayasib Coffee</a>
+
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Toggle navigation"
+        >
+          ☰
+        </button>
+
+        <nav class="nav" id="navMenu">
+          <a href="index.html" class="active">Home</a>
+          <a href="services.html">Menu</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-content">
+          <div>
+            <p class="tagline" id="greetingText">Welcome to Ayasib Coffee</p>
+            <h1>Every Cup Tells a Story.</h1>
+            <p>
+              From freshly brewed espresso to delicious pastries, Ayasib Coffee
+              is the perfect place to relax, work, and create memorable moments.
+            </p>
+            <a href="services.html" class="btn">Start Your Coffee Journey</a>
+          </div>
+
+          <div class="hero-card">
+            <h2>Today’s Highlight</h2>
+            <p class="maintext">
+              Treat yourself to our Signature Caramel Latte paired with a warm
+              Butter Croissant the perfect combination for any time of the
+              day.<br />
+              <br />
+              "Good coffee. Good company. Great memories."
+            </p>
+            <p class="today" id="currentDate"></p>
+          </div>
+        </div>
+      </section>
+
+  
+
+      <section class="features">
+        <div class="container">
+          <h2>Why Customers Love Us</h2>
+
+          <div class="grid">
+            <article class="card">
+              <div class="feature-icon">☕</div>
+
+              <h3>Freshly Brewed</h3>
+
+              <p>
+                Every cup is handcrafted using freshly roasted premium coffee
+                beans, delivering rich aroma and exceptional flavor in every
+                sip.
+              </p>
+            </article>
+
+            <article class="card">
+              <div class="feature-icon">🪑</div>
+
+              <h3>Cozy Atmosphere</h3>
+
+              <p>
+                Whether you're studying, working, or catching up with friends,
+                our café offers a warm and relaxing environment.
+              </p>
+            </article>
+
+            <article class="card">
+              <div class="feature-icon">🥐</div>
+
+              <h3>Delicious Snacks</h3>
+
+              <p>
+                Freshly baked pastries, sandwiches, and desserts perfectly
+                paired with your favorite handcrafted coffee.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>
+          &copy; <span id="year"></span> Ayasib Coffee Shop. All rights
+          reserved.
+        </p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
